@@ -1,16 +1,18 @@
 package model;
 
+import java.util.Objects;
+
 public class Usuario {
-    private int id;
+    private int email;
     private String nombre;
 
-    public Usuario(int id, String nombre) {
-        this.id = id;
+    public Usuario(int email, String nombre) {
+        this.email = email;
         this.nombre = nombre;
     }
 
-    public int getId() {
-        return id;
+    public int getEmail() {
+        return email;
     }
 
     public String getNombre() {
